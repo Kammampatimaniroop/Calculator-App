@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%232563eb%22/><rect x=%2212%22 y=%228%22 width=%2240%22 height=%2248%22 rx=%224%22 fill=%22white%22/><rect x=%2217%22 y=%2213%22 width=%2230%22 height=%2210%22 rx=%222%22 fill=%22%23bfdbfe%22/><circle cx=%2222%22 cy=%2231%22 r=%223%22 fill=%22%232563eb%22/><circle cx=%2232%22 cy=%2231%22 r=%223%22 fill=%22%232563eb%22/><circle cx=%2242%22 cy=%2231%22 r=%223%22 fill=%22%232563eb%22/><circle cx=%2222%22 cy=%2243%22 r=%223%22 fill=%22%232563eb%22/><circle cx=%2232%22 cy=%2243%22 r=%223%22 fill=%22%232563eb%22/><circle cx=%2242%22 cy=%2243%22 r=%223%22 fill=%22%232563eb%22/></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h2>Calculator</h2>
+
+        <input type="text" id="display" readonly>
+
+        <div class="buttons">
+            <button class="clear" onclick="clearDisplay()">AC</button>
+            <button class="operator" onclick="deleteLast()">DEL</button>
+            <button class="operator" onclick="appendValue('%')">%</button>
+            <button class="operator" onclick="appendValue('/')">÷</button>
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button class="operator" onclick="appendValue('*')">×</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button class="operator" onclick="appendValue('-')">−</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button class="operator" onclick="appendValue('+')">+</button>
+
+            <button onclick="appendValue('00')">00</button>
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
